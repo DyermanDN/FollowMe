@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #f0f4f8 0%, #d9e2ec 100%);
+  background-attachment: fixed;
+}
+
+@media (prefers-color-scheme: dark) {
+
+  html,
+  body,
+  #root {
+    background: linear-gradient(135deg, #111827 0%, #1f2937 100%);
+    background-attachment: fixed;
+  }
+}

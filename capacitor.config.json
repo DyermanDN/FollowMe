@@ -1,0 +1,13 @@
+{
+  "appId": "com.flotapwa.app",
+  "appName": "flota-pwa",
+  "webDir": "dist",
+  "android": {
+    "useLegacyBridge": true
+  },
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    }
+  }
+}

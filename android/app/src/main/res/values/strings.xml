@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">flota-pwa</string>
+    <string name="title_activity_main">flota-pwa</string>
+    <string name="package_name">com.flotapwa.app</string>
+    <string name="custom_url_scheme">com.flotapwa.app</string>
+</resources>

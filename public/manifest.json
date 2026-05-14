@@ -1,0 +1,16 @@
+{
+  "name": "Flota PWA",
+  "short_name": "Flota PWA",
+  "description": "Sistema de Monitoreo de Flotas",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2554/2554978.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
