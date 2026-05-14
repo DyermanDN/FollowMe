@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef, useMemo } from 'react';
+import logo from '../assets/logo.png';
 import { MapContainer, TileLayer, Marker, Popup, useMap, Polyline, CircleMarker } from 'react-leaflet';
 import L from 'leaflet';
 import { Capacitor, CapacitorHttp } from '@capacitor/core';
@@ -214,10 +215,10 @@ export default function AdminDashboard({ onLogout, gasUrl }) {
     <div className="flex flex-col h-screen w-full bg-gray-100 dark:bg-gray-900 font-sans">
       <header className="bg-white dark:bg-gray-800 shadow-md p-4 flex justify-between items-center z-50">
         <div className="flex items-center space-x-4">
-          <div className="w-12 h-12 bg-blue-600 rounded-xl flex items-center justify-center text-white shadow-lg">
-            <svg className="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"></path></svg>
+          <div className="h-10 w-auto">
+            <img src={logo} alt="Neopack Logo" className="h-full w-auto object-contain" />
           </div>
-          <div>
+          <div className="border-l border-gray-200 dark:border-gray-700 pl-4">
             <h1 className="text-xl font-bold text-gray-800 dark:text-white leading-tight">Centro de Monitoreo</h1>
             <p className="text-sm text-gray-500 dark:text-gray-400">
               {loading ? 'Actualizando...' : `Última actualización: ${lastUpdate.toLocaleTimeString()}`}

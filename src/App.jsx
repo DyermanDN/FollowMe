@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
+import logo from './assets/logo.png';
 import 'leaflet/dist/leaflet.css';
 import L from 'leaflet';
 import LoginPad from './components/LoginPad';
@@ -285,10 +286,10 @@ function Dashboard({ user, onLogout }) {
     <div className="min-h-screen text-gray-900 dark:text-gray-100 pb-24 font-sans">
       <header className="bg-white/70 dark:bg-gray-900/70 backdrop-blur-md p-4 shadow-sm border-b border-white/20 dark:border-gray-700/50 flex justify-between items-center sticky top-0 z-50">
         <div className="flex items-center space-x-3">
-          <div className="w-10 h-10 rounded-full bg-gradient-to-tr from-blue-600 to-indigo-500 text-white flex items-center justify-center font-bold text-lg shadow-md">
-            {user.nombre.charAt(0).toUpperCase()}
+          <div className="h-8 w-auto">
+            <img src={logo} alt="Neopack Logo" className="h-full w-auto object-contain" />
           </div>
-          <div>
+          <div className="border-l border-gray-200 dark:border-gray-700 pl-3">
             <div className="flex items-center space-x-2">
               <h1 className="text-lg font-bold text-gray-800 dark:text-white leading-tight">{user.nombre}</h1>
               <span className="bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-gray-200 text-[10px] px-2 py-0.5 rounded-md font-bold tracking-wider">{user.vehiculo}</span>
