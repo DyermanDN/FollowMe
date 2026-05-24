@@ -21,3 +21,30 @@ body,
     background-attachment: fixed;
   }
 }
+
+@media (max-height: 520px) {
+  /* Compactar el header en pantallas de baja altura */
+  header {
+    padding: 0.375rem 0.75rem !important; /* py-1.5 px-3 */
+  }
+  header img {
+    height: 1.5rem !important; /* h-6 equivalent */
+  }
+  header h1 {
+    font-size: 0.875rem !important; /* text-sm equivalent */
+  }
+  header p {
+    font-size: 0.6875rem !important; /* text-[11px] equivalent */
+  }
+  header button {
+    padding: 0.375rem !important; /* py-1.5 px-1.5 */
+  }
+  header svg {
+    width: 1.125rem !important; /* w-4.5 */
+    height: 1.125rem !important; /* h-4.5 */
+  }
+  header .bg-emerald-100 {
+    padding: 0.125rem 0.5rem !important; /* py-0.5 px-2 */
+    font-size: 0.6875rem !important; /* text-[11px] */
+  }
+}
