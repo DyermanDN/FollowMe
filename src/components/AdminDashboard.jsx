@@ -467,7 +467,7 @@ export default function AdminDashboard({ onLogout, gasUrl }) {
 
         {/* Leyenda flotante (Solo en Vivo) */}
         {viewMode === 'live' && (
-          <div className="absolute bottom-6 left-6 z-[1000] bg-white/90 backdrop-blur-md p-4 rounded-2xl shadow-xl border border-gray-100 dark:border-gray-800 max-h-[300px] overflow-y-auto w-64 hidden md:block">
+          <div className="absolute bottom-6 left-6 z-[1000] bg-white/90 dark:bg-gray-800/90 backdrop-blur-md p-4 rounded-2xl shadow-xl border border-gray-100 dark:border-gray-700 max-h-[300px] overflow-y-auto w-64 hidden md:block">
             <h3 className="font-bold text-gray-800 dark:text-white mb-3 text-sm uppercase tracking-wider">Unidades en Ruta ({fleet.length})</h3>
             <div className="space-y-3">
               {fleet.length === 0 && <p className="text-sm text-gray-500 italic dark:text-gray-400">No hay unidades activas</p>}
